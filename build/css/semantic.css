@@ -1,0 +1,64 @@
+/* GENERATED from tokens/semantic + tokens/base — do not edit. */
+:root {
+  /* Semantic — defaults to LIGHT theme */
+  --ds-brand-primary: var(--ds-color-indigo-900);
+  --ds-brand-secondary: var(--ds-color-deepviolet-600);
+  --ds-brand-interactive: var(--ds-color-purplerain-500);
+  --ds-gradient-cta: linear-gradient(90deg, var(--ds-color-electricblue-400) 0%, var(--ds-color-purplerain-500) 100%);
+  --ds-gradient-hero: linear-gradient(180deg, var(--ds-color-purplerain-500) 0%, var(--ds-color-indigo-900) 50%, var(--ds-color-neutral-midnight) 100%);
+
+  --ds-background: var(--ds-color-neutral-0);
+  --ds-surface: var(--ds-color-neutral-100);
+  --ds-text: var(--ds-color-neutral-midnight);
+  --ds-text-muted: var(--ds-color-neutral-500);
+  --ds-border: var(--ds-color-neutral-200);
+  --ds-link: var(--ds-color-purplerain-500);
+  --ds-accent: var(--ds-color-electricblue-400);
+
+  /* feedback — SYSTEM DEFAULTS, not brand-derived */
+  --ds-success:#1f9d57; --ds-warning:#c98a00; --ds-error:#d23b3b; --ds-info: var(--ds-color-electricblue-500);
+
+  --ds-type-family: var(--ds-font-sans);
+  --ds-type-headline: var(--ds-fw-bold);
+  --ds-type-subhead: var(--ds-fw-semibold);
+  --ds-type-body: var(--ds-fw-light);
+
+  /* Base component roles */
+  --ds-action-primary-bg: var(--ds-gradient-cta);
+  --ds-action-primary-bg-fallback: var(--ds-brand-interactive);
+  --ds-action-primary-text: var(--ds-color-neutral-0);
+  --ds-action-primary-radius: var(--ds-radius-pill);
+
+  --ds-action-secondary-bg: var(--ds-brand-primary);
+  --ds-action-secondary-text: var(--ds-color-neutral-0);
+  --ds-action-secondary-radius: var(--ds-radius-interactive);
+
+  --ds-action-ghost-bg: transparent;
+  --ds-action-ghost-text: var(--ds-brand-interactive);
+  --ds-action-ghost-border: var(--ds-brand-interactive);
+  --ds-action-ghost-radius: var(--ds-radius-interactive);
+
+  --ds-action-destructive-bg: var(--ds-error);
+  --ds-action-destructive-text: var(--ds-color-neutral-0);
+
+  --ds-card-bg: var(--ds-surface);
+  --ds-card-radius: var(--ds-radius-interactive);
+  --ds-card-glass-bg: rgba(255,255,255,0.05);
+  --ds-card-glass-border: rgba(255,255,255,0.12);
+  --ds-image-radius: var(--ds-radius-static);
+
+  --ds-field-border: var(--ds-border);
+  --ds-field-border-focus: var(--ds-brand-interactive);
+  --ds-field-radius: var(--ds-radius-interactive);
+}
+
+/* DARK theme — Midnight base; primary accent flips to Purple Rain */
+[data-theme="dark"] {
+  --ds-brand-primary: var(--ds-color-purplerain-500);
+  --ds-background: var(--ds-color-neutral-midnight);
+  --ds-surface: var(--ds-color-neutral-800);
+  --ds-text: var(--ds-color-neutral-0);
+  --ds-text-muted: var(--ds-color-neutral-400);
+  --ds-border: var(--ds-color-neutral-700);
+  --ds-action-secondary-bg: var(--ds-color-purplerain-500);
+}

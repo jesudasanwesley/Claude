@@ -1,0 +1,52 @@
+{
+  "color": {
+    "brand": {
+      "primary":   { "$value": "{color.indigo.900}", "$type": "color", "$description": "Brand identity — Indigo" },
+      "secondary": { "$value": "{color.deepViolet.600}", "$type": "color" },
+      "interactive": { "$value": "{color.purpleRain.500}", "$type": "color", "$description": "Links, bullets, rules, hover" }
+    },
+    "gradient": {
+      "cta":  { "$value": "linear-gradient(90deg, {color.electricBlue.400} 0%, {color.purpleRain.500} 100%)", "$type": "gradient", "$description": "Electric Blue to Purple Rain — CTAs & emphasis only" },
+      "hero": { "$value": "linear-gradient(180deg, {color.purpleRain.500} 0%, {color.indigo.900} 50%, {color.neutral.midnight} 100%)", "$type": "gradient" }
+    },
+    "background": {
+      "light": { "$value": "{color.neutral.0}", "$type": "color" },
+      "dark":  { "$value": "{color.neutral.midnight}", "$type": "color" }
+    },
+    "surface": {
+      "light": { "$value": "{color.neutral.100}", "$type": "color" },
+      "dark":  { "$value": "{color.neutral.800}", "$type": "color" }
+    },
+    "text": {
+      "light": { "$value": "{color.neutral.midnight}", "$type": "color" },
+      "dark":  { "$value": "{color.neutral.0}", "$type": "color" },
+      "muted-light": { "$value": "{color.neutral.500}", "$type": "color" },
+      "muted-dark":  { "$value": "{color.neutral.400}", "$type": "color" }
+    },
+    "border": {
+      "light": { "$value": "{color.neutral.200}", "$type": "color" },
+      "dark":  { "$value": "{color.neutral.700}", "$type": "color" }
+    },
+    "link":   { "$value": "{color.purpleRain.500}", "$type": "color" },
+    "accent": { "$value": "{color.electricBlue.400}", "$type": "color" },
+    "feedback": {
+      "_note": "Brand defines no status colors — these are SYSTEM DEFAULTS pending brand values.",
+      "success": { "$value": "#1f9d57", "$type": "color" },
+      "warning": { "$value": "#c98a00", "$type": "color" },
+      "error":   { "$value": "#d23b3b", "$type": "color" },
+      "info":    { "$value": "{color.electricBlue.500}", "$type": "color" }
+    }
+  },
+  "radius": {
+    "interactive": { "$value": "{radius.interactive}", "$type": "dimension" },
+    "static":      { "$value": "{radius.static}", "$type": "dimension" },
+    "pill":        { "$value": "{radius.pill}", "$type": "dimension" }
+  },
+  "typography": {
+    "family":  { "$value": "{fontFamily.sans}", "$type": "fontFamily" },
+    "headline": { "$value": "{fontWeight.bold}", "$type": "fontWeight" },
+    "subhead":  { "$value": "{fontWeight.semibold}", "$type": "fontWeight" },
+    "body":     { "$value": "{fontWeight.light}", "$type": "fontWeight" },
+    "emphasis": { "$value": "{fontWeight.regular}", "$type": "fontWeight" }
+  }
+}

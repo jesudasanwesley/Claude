@@ -1,0 +1,191 @@
+<!-- Bounteous brand button — every value resolves from CSS variables (tokens). No hardcoded brand colors/radii in component rules. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bounteous — Button (in-brand, token-driven)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200;0,6..12,300;0,6..12,400;0,6..12,600;0,6..12,700&display=swap" rel="stylesheet">
+<style>
+/* GENERATED from tokens/core — do not edit. Bounteous brand. */
+:root {
+  /* Indigo */
+  --ds-color-indigo-50:#f2f2ff; --ds-color-indigo-100:#e8e7ff; --ds-color-indigo-200:#d4d3ff;
+  --ds-color-indigo-300:#b4afff; --ds-color-indigo-400:#8e82ff; --ds-color-indigo-500:#694fff;
+  --ds-color-indigo-600:#562bfc; --ds-color-indigo-700:#4819e8; --ds-color-indigo-800:#3c15c2;
+  --ds-color-indigo-900:#33139f; --ds-color-indigo-950:#1c096c;
+  /* Purple Rain */
+  --ds-color-purplerain-50:#f6f2ff; --ds-color-purplerain-100:#ede8ff; --ds-color-purplerain-200:#ded4ff;
+  --ds-color-purplerain-300:#c7b1ff; --ds-color-purplerain-400:#ac85ff; --ds-color-purplerain-500:#853eff;
+  --ds-color-purplerain-600:#8530f7; --ds-color-purplerain-700:#771ee3; --ds-color-purplerain-800:#6318bf;
+  --ds-color-purplerain-900:#52169c; --ds-color-purplerain-950:#330b6a;
+  /* Deep Violet */
+  --ds-color-deepviolet-500:#7656fc; --ds-color-deepviolet-600:#693af4; --ds-color-deepviolet-700:#5621e0;
+  /* Electric Blue */
+  --ds-color-electricblue-300:#78cdff; --ds-color-electricblue-400:#34b4ff; --ds-color-electricblue-500:#0699f1;
+  /* Neutral / Midnight */
+  --ds-color-neutral-0:#ffffff; --ds-color-neutral-50:#fafafa; --ds-color-neutral-100:#f3f4f6;
+  --ds-color-neutral-200:#e2e4e9; --ds-color-neutral-300:#d1d4db; --ds-color-neutral-400:#9ba1b0;
+  --ds-color-neutral-500:#6b7180; --ds-color-neutral-600:#4c5261; --ds-color-neutral-700:#3a3f4b;
+  --ds-color-neutral-800:#25272c; --ds-color-neutral-900:#16181d; --ds-color-neutral-950:#08090c;
+  --ds-color-neutral-midnight:#0b111c;
+  /* Radius */
+  --ds-radius-static:4px; --ds-radius-interactive:24px; --ds-radius-pill:9999px;
+  /* Type */
+  --ds-font-sans:'Nunito Sans', system-ui, -apple-system, sans-serif;
+  --ds-fw-extralight:200; --ds-fw-light:300; --ds-fw-regular:400; --ds-fw-semibold:600; --ds-fw-bold:700;
+  --ds-fs-xs:12px; --ds-fs-sm:14px; --ds-fs-md:16px; --ds-fs-lg:20px; --ds-fs-xl:28px; --ds-fs-2xl:40px;
+}
+
+/* GENERATED from tokens/semantic + tokens/base — do not edit. */
+:root {
+  /* Semantic — defaults to LIGHT theme */
+  --ds-brand-primary: var(--ds-color-indigo-900);
+  --ds-brand-secondary: var(--ds-color-deepviolet-600);
+  --ds-brand-interactive: var(--ds-color-purplerain-500);
+  --ds-gradient-cta: linear-gradient(90deg, var(--ds-color-electricblue-400) 0%, var(--ds-color-purplerain-500) 100%);
+  --ds-gradient-hero: linear-gradient(180deg, var(--ds-color-purplerain-500) 0%, var(--ds-color-indigo-900) 50%, var(--ds-color-neutral-midnight) 100%);
+
+  --ds-background: var(--ds-color-neutral-0);
+  --ds-surface: var(--ds-color-neutral-100);
+  --ds-text: var(--ds-color-neutral-midnight);
+  --ds-text-muted: var(--ds-color-neutral-500);
+  --ds-border: var(--ds-color-neutral-200);
+  --ds-link: var(--ds-color-purplerain-500);
+  --ds-accent: var(--ds-color-electricblue-400);
+
+  /* feedback — SYSTEM DEFAULTS, not brand-derived */
+  --ds-success:#1f9d57; --ds-warning:#c98a00; --ds-error:#d23b3b; --ds-info: var(--ds-color-electricblue-500);
+
+  --ds-type-family: var(--ds-font-sans);
+  --ds-type-headline: var(--ds-fw-bold);
+  --ds-type-subhead: var(--ds-fw-semibold);
+  --ds-type-body: var(--ds-fw-light);
+
+  /* Base component roles */
+  --ds-action-primary-bg: var(--ds-gradient-cta);
+  --ds-action-primary-bg-fallback: var(--ds-brand-interactive);
+  --ds-action-primary-text: var(--ds-color-neutral-0);
+  --ds-action-primary-radius: var(--ds-radius-pill);
+
+  --ds-action-secondary-bg: var(--ds-brand-primary);
+  --ds-action-secondary-text: var(--ds-color-neutral-0);
+  --ds-action-secondary-radius: var(--ds-radius-interactive);
+
+  --ds-action-ghost-bg: transparent;
+  --ds-action-ghost-text: var(--ds-brand-interactive);
+  --ds-action-ghost-border: var(--ds-brand-interactive);
+  --ds-action-ghost-radius: var(--ds-radius-interactive);
+
+  --ds-action-destructive-bg: var(--ds-error);
+  --ds-action-destructive-text: var(--ds-color-neutral-0);
+
+  --ds-card-bg: var(--ds-surface);
+  --ds-card-radius: var(--ds-radius-interactive);
+  --ds-card-glass-bg: rgba(255,255,255,0.05);
+  --ds-card-glass-border: rgba(255,255,255,0.12);
+  --ds-image-radius: var(--ds-radius-static);
+
+  --ds-field-border: var(--ds-border);
+  --ds-field-border-focus: var(--ds-brand-interactive);
+  --ds-field-radius: var(--ds-radius-interactive);
+}
+
+/* DARK theme — Midnight base; primary accent flips to Purple Rain */
+[data-theme="dark"] {
+  --ds-brand-primary: var(--ds-color-purplerain-500);
+  --ds-background: var(--ds-color-neutral-midnight);
+  --ds-surface: var(--ds-color-neutral-800);
+  --ds-text: var(--ds-color-neutral-0);
+  --ds-text-muted: var(--ds-color-neutral-400);
+  --ds-border: var(--ds-color-neutral-700);
+  --ds-action-secondary-bg: var(--ds-color-purplerain-500);
+}
+
+</style>
+<style>
+  /* ---- Headless button: consumes ONLY tokens ---- */
+  .btn {
+    font-family: var(--ds-type-family);
+    font-weight: var(--ds-fw-semibold);
+    font-size: var(--ds-fs-md);
+    line-height: 1;
+    border: 2px solid transparent;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: .5em;
+    padding: 12px 24px;
+    transition: filter .15s ease, transform .05s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn:focus-visible { outline: 3px solid var(--ds-accent); outline-offset: 2px; }
+  .btn:disabled { opacity: .4; cursor: not-allowed; }
+
+  .btn--primary { background: var(--ds-action-primary-bg); color: var(--ds-action-primary-text); border-radius: var(--ds-action-primary-radius); }
+  .btn--primary:hover:not(:disabled) { filter: brightness(1.08); }
+
+  .btn--secondary { background: var(--ds-action-secondary-bg); color: var(--ds-action-secondary-text); border-radius: var(--ds-action-secondary-radius); }
+  .btn--secondary:hover:not(:disabled) { filter: brightness(1.1); }
+
+  .btn--ghost { background: var(--ds-action-ghost-bg); color: var(--ds-action-ghost-text); border-color: var(--ds-action-ghost-border); border-radius: var(--ds-action-ghost-radius); }
+  .btn--ghost:hover:not(:disabled) { background: color-mix(in srgb, var(--ds-action-ghost-text) 12%, transparent); }
+
+  .btn--destructive { background: var(--ds-action-destructive-bg); color: var(--ds-action-destructive-text); border-radius: var(--ds-action-primary-radius); }
+
+  .btn--sm { padding: 8px 16px; font-size: var(--ds-fs-sm); }
+  .btn--lg { padding: 16px 32px; font-size: var(--ds-fs-lg); }
+
+  /* ---- Page scaffold (demo only) ---- */
+  body { margin: 0; font-family: var(--ds-type-family); }
+  .stage { padding: 40px; background: var(--ds-background); color: var(--ds-text); }
+  .stage h2 { font-weight: var(--ds-fw-bold); margin: 0 0 4px; font-size: var(--ds-fs-lg); }
+  .stage p.sub { font-weight: var(--ds-fw-light); color: var(--ds-text-muted); margin: 0 0 24px; font-size: var(--ds-fs-sm); }
+  .row { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 22px; }
+  .label { font-size: var(--ds-fs-xs); letter-spacing: .12em; text-transform: uppercase; color: var(--ds-text-muted); width: 100%; font-weight: var(--ds-fw-semibold); }
+  .glass { margin-top: 8px; padding: 28px; border-radius: var(--ds-card-radius); background: var(--ds-card-glass-bg); border: 1px solid var(--ds-card-glass-border); backdrop-filter: blur(12px); max-width: 420px; }
+  .glass h3 { font-weight: var(--ds-fw-bold); margin: 0 0 8px; }
+  .glass p { font-weight: var(--ds-fw-light); margin: 0 0 18px; color: var(--ds-color-neutral-300); }
+  .eyebrow { font-size: var(--ds-fs-xs); letter-spacing: .18em; text-transform: uppercase; color: var(--ds-link); font-weight: var(--ds-fw-regular); font-variant: small-caps; }
+</style>
+</head>
+<body>
+  <!-- LIGHT -->
+  <section class="stage" data-theme="light">
+    <p class="eyebrow">Bounteous Brand · Button</p>
+    <h2>On light background</h2>
+    <p class="sub">Primary = Electric Blue → Purple Rain gradient, pill. Secondary = Indigo. Ghost = Purple Rain.</p>
+    <div class="row"><span class="label">Variants</span>
+      <button class="btn btn--primary">Get in touch →</button>
+      <button class="btn btn--secondary">Learn more</button>
+      <button class="btn btn--ghost">Read the case study</button>
+      <button class="btn btn--destructive">Delete</button>
+    </div>
+    <div class="row"><span class="label">Sizes</span>
+      <button class="btn btn--primary btn--sm">Small</button>
+      <button class="btn btn--primary">Medium</button>
+      <button class="btn btn--primary btn--lg">Large</button>
+      <button class="btn btn--primary" disabled>Disabled</button>
+    </div>
+  </section>
+
+  <!-- DARK -->
+  <section class="stage" data-theme="dark">
+    <p class="eyebrow">Bounteous Brand · Button</p>
+    <h2>On Midnight background</h2>
+    <p class="sub">Primary accent flips to Purple Rain. Glass Effect cards on dark only.</p>
+    <div class="row"><span class="label">Variants</span>
+      <button class="btn btn--primary">Get in touch →</button>
+      <button class="btn btn--secondary">Learn more</button>
+      <button class="btn btn--ghost">Read the case study</button>
+    </div>
+    <div class="glass">
+      <h3>Agentic Experience &amp; Engineering</h3>
+      <p>Design, build, and integrate agent experiences aligned to your enterprise requirements.</p>
+      <button class="btn btn--primary">Explore →</button>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bounteous PDP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,200;6..12,300;6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<!-- Bounteous brand DS tokens (source of truth) -->
+<link rel="stylesheet" href="../build/css/core.css">
+<link rel="stylesheet" href="../build/css/semantic.css">
+<link rel="stylesheet" href="../build/css/extension.css">
+<!-- Page styles, consuming only --ds-* tokens -->
+<link rel="stylesheet" href="pdp.css">
+<style>html,body{margin:0;height:100%;background:var(--ds-color-neutral-midnight)}</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.3-9C1 8.5 3 4.5 7 4.5c2 0 3.4 1.2 5 3 1.6-1.8 3-3 5-3 4 0 6 4 4.3 7.5C19 16.5 12 21 12 21z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.6 5.5 6 .8-4.4 4.2 1.1 6L12 17l-5.3 2.7 1.1-6L3.4 9.3l6-.8z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M17 6.5c0-2-2.2-3-5-3s-5 1-5 3.2c0 4.8 10 2.8 10 7.6 0 2.2-2.2 3.2-5 3.2s-5-1-5-3"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 5h14v11H1zM15 8h4l3 3v5h-7M5.5 19a2 2 0 100-4 2 2 0 000 4zM18.5 19a2 2 0 100-4 2 2 0 000 4z"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 12.4a2 2 0 002 1.6h7.7a2 2 0 002-1.6L22 8H6"/><circle cx="9" cy="20" r="1.4" fill="currentColor" stroke="none"/><circle cx="18" cy="20" r="1.4" fill="currentColor" stroke="none"/></symbol>
+</defs></svg>
+
+<main class="pdp">
+
+  <!-- HeaderBase -->
+  <header class="pdp__header">
+    <nav class="pdp__menu"><a>Shop</a><a>Audio</a><a>Support</a></nav>
+    <div class="pdp__logo">BOUNTEOUS</div>
+    <button class="pdp__iconbtn" aria-label="Search"><svg class="ds-icon"><use href="#i-search"/></svg></button>
+  </header>
+
+  <!-- Breadcrumbs -->
+  <nav class="pdp__crumbs"><a>Home</a><span class="sep">/</span><a>Audio</a><span class="sep">/</span><span>Over-ear</span></nav>
+
+  <!-- Product region -->
+  <div class="pdp__product">
+
+    <!-- ProductMediaSection -->
+    <section class="pdp__media">
+      <div class="pdp__media-main" role="img" aria-label="Lumen Pro headphones"></div>
+      <div class="pdp__thumbs">
+        <div class="pdp__thumb is-selected"></div>
+        <div class="pdp__thumb"></div>
+        <div class="pdp__thumb"></div>
+        <div class="pdp__thumb"></div>
+      </div>
+    </section>
+
+    <!-- Right info column -->
+    <section class="pdp__info">
+
+      <!-- ProductBrandRating -->
+      <div class="pdp__brandrow">
+        <span class="pdp__brand">Bounteous Audio</span>
+        <button class="pdp__heart" aria-label="Add to wishlist"><svg class="ds-icon"><use href="#i-heart"/></svg></button>
+      </div>
+      <div class="pdp__stars">
+        <svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg>
+        <svg class="star"><use href="#i-star"/></svg><svg class="star"><use href="#i-star"/></svg>
+        <svg class="star"><use href="#i-star"/></svg>
+        <span class="count">4.8 (2,140)</span>
+      </div>
+
+      <!-- ProductNameText -->
+      <h1 class="pdp__name">Lumen Pro Over-Ear Headphones</h1>
+
+      <!-- ProductPrice -->
+      <div class="pdp__price">
+        <span class="now">$249</span>
+        <span class="was">$329</span>
+        <span class="off">Save 24%</span>
+      </div>
+
+      <!-- SizeColorSelector -->
+      <div class="pdp__selector">
+        <a class="pdp__sizelink" href="#">Fit &amp; sizing guide</a>
+        <div class="pdp__dropdowns">
+          <button class="pdp__dropdown"><span class="label">Color: Midnight</span><svg class="ds-icon"><use href="#i-chevron"/></svg></button>
+          <button class="pdp__dropdown"><span class="label">Edition: Standard</span><svg class="ds-icon"><use href="#i-chevron"/></svg></button>
+        </div>
+      </div>
+
+      <!-- AvailableOptionsText -->
+      <div class="pdp__opthead">Purchase options</div>
+
+      <!-- CardSelector(s) -->
+      <div class="pdp__cards">
+        <div class="pdp__card is-selected">
+          <span class="badge-icon"><svg class="ds-icon"><use href="#i-dollar"/></svg></span>
+          <span class="to-order">Buy outright</span>
+          <span class="price">$249</span>
+        </div>
+        <div class="pdp__card">
+          <span class="badge-icon"><svg class="ds-icon"><use href="#i-dollar"/></svg></span>
+          <span class="to-order">12-month plan</span>
+          <span class="price">$21/mo</span>
+        </div>
+      </div>
+
+      <!-- IconWithText -->
+      <div class="pdp__delivery">
+        <svg class="ds-icon"><use href="#i-truck"/></svg>
+        <span>Free 2-day delivery — arrives by Jun 14</span>
+      </div>
+
+      <!-- Button -->
+      <button class="pdp__cta"><svg class="ds-icon"><use href="#i-cart"/></svg> Add to cart</button>
+
+    </section>
+  </div>
+</main>
+</body>
+</html>

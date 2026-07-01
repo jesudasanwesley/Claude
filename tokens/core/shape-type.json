@@ -1,0 +1,30 @@
+{
+  "radius": {
+    "static": { "$value": "4px", "$type": "dimension", "$description": "Static images only" },
+    "interactive": { "$value": "24px", "$type": "dimension", "$description": "Buttons, cards, modals, containers" },
+    "pill": { "$value": "9999px", "$type": "dimension", "$description": "Fully rounded CTA buttons" }
+  },
+  "fontFamily": {
+    "sans": { "$value": "'Nunito Sans', system-ui, -apple-system, sans-serif", "$type": "fontFamily", "$description": "Sole brand typeface" }
+  },
+  "fontWeight": {
+    "extraLight": { "$value": 200, "$type": "fontWeight" },
+    "light": { "$value": 300, "$type": "fontWeight" },
+    "regular": { "$value": 400, "$type": "fontWeight" },
+    "semibold": { "$value": 600, "$type": "fontWeight" },
+    "bold": { "$value": 700, "$type": "fontWeight" }
+  },
+  "fontSize": {
+    "_note": "Brand guide gives no numeric scale — values below are base defaults, pending designer confirmation.",
+    "xs":  { "$value": "12px", "$type": "dimension" },
+    "sm":  { "$value": "14px", "$type": "dimension" },
+    "md":  { "$value": "16px", "$type": "dimension" },
+    "lg":  { "$value": "20px", "$type": "dimension" },
+    "xl":  { "$value": "28px", "$type": "dimension" },
+    "2xl": { "$value": "40px", "$type": "dimension" }
+  },
+  "lineHeight": {
+    "tight": { "$value": "1.15", "$type": "number" },
+    "normal": { "$value": "1.5", "$type": "number" }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "action": {
+    "primary": {
+      "bg":          { "$value": "{color.gradient.cta}", "$type": "gradient", "$description": "CTA gradient per brand" },
+      "bg-fallback": { "$value": "{color.brand.interactive}", "$type": "color", "$description": "Solid fallback where gradients unsupported" },
+      "text":        { "$value": "{color.neutral.0}", "$type": "color" },
+      "radius":      { "$value": "{radius.pill}", "$type": "dimension" }
+    },
+    "secondary": {
+      "bg":     { "$value": "{color.brand.primary}", "$type": "color" },
+      "text":   { "$value": "{color.neutral.0}", "$type": "color" },
+      "radius": { "$value": "{radius.interactive}", "$type": "dimension" }
+    },
+    "ghost": {
+      "bg":     { "$value": "transparent", "$type": "color" },
+      "text":   { "$value": "{color.brand.interactive}", "$type": "color" },
+      "border": { "$value": "{color.brand.interactive}", "$type": "color" },
+      "radius": { "$value": "{radius.interactive}", "$type": "dimension" }
+    },
+    "destructive": {
+      "bg":     { "$value": "{color.feedback.error}", "$type": "color", "$description": "Uses system-default error — no brand value" },
+      "text":   { "$value": "{color.neutral.0}", "$type": "color" },
+      "radius": { "$value": "{radius.pill}", "$type": "dimension" }
+    },
+    "size": {
+      "sm": { "padding-y": "8px",  "padding-x": "16px", "font-size": "{fontSize.sm}" },
+      "md": { "padding-y": "12px", "padding-x": "24px", "font-size": "{fontSize.md}" },
+      "lg": { "padding-y": "16px", "padding-x": "32px", "font-size": "{fontSize.lg}" }
+    }
+  },
+  "surface": {
+    "card": {
+      "bg":     { "$value": "{color.surface.dark}", "$type": "color" },
+      "radius": { "$value": "{radius.interactive}", "$type": "dimension" },
+      "glass-bg":     { "$value": "rgba(255,255,255,0.05)", "$type": "color", "$description": "Glass Effect — dark backgrounds only" },
+      "glass-border": { "$value": "rgba(255,255,255,0.12)", "$type": "color" }
+    },
+    "image": {
+      "radius": { "$value": "{radius.static}", "$type": "dimension" }
+    }
+  },
+  "form": {
+    "field": {
+      "border":       { "$value": "{color.border.light}", "$type": "color" },
+      "border-focus": { "$value": "{color.brand.interactive}", "$type": "color" },
+      "radius":       { "$value": "{radius.interactive}", "$type": "dimension" },
+      "text":         { "$value": "{color.text.light}", "$type": "color" }
+    }
+  }
+}

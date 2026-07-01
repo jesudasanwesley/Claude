@@ -1,0 +1,32 @@
+/* GENERATED from tokens/core — do not edit. Bounteous brand. */
+:root {
+  /* Indigo */
+  --ds-color-indigo-50:#f2f2ff; --ds-color-indigo-100:#e8e7ff; --ds-color-indigo-200:#d4d3ff;
+  --ds-color-indigo-300:#b4afff; --ds-color-indigo-400:#8e82ff; --ds-color-indigo-500:#694fff;
+  --ds-color-indigo-600:#562bfc; --ds-color-indigo-700:#4819e8; --ds-color-indigo-800:#3c15c2;
+  --ds-color-indigo-900:#33139f; --ds-color-indigo-950:#1c096c;
+  /* Purple Rain */
+  --ds-color-purplerain-50:#f6f2ff; --ds-color-purplerain-100:#ede8ff; --ds-color-purplerain-200:#ded4ff;
+  --ds-color-purplerain-300:#c7b1ff; --ds-color-purplerain-400:#ac85ff; --ds-color-purplerain-500:#853eff;
+  --ds-color-purplerain-600:#8530f7; --ds-color-purplerain-700:#771ee3; --ds-color-purplerain-800:#6318bf;
+  --ds-color-purplerain-900:#52169c; --ds-color-purplerain-950:#330b6a;
+  /* Deep Violet */
+  --ds-color-deepviolet-500:#7656fc; --ds-color-deepviolet-600:#693af4; --ds-color-deepviolet-700:#5621e0;
+  /* Electric Blue */
+  --ds-color-electricblue-50:#eff8ff; --ds-color-electricblue-100:#dff0ff; --ds-color-electricblue-200:#b8e3ff;
+  --ds-color-electricblue-300:#78cdff; --ds-color-electricblue-400:#34b4ff; --ds-color-electricblue-500:#0699f1;
+  --ds-color-electricblue-600:#0079ce; --ds-color-electricblue-700:#0061a7; --ds-color-electricblue-800:#02528a;
+  --ds-color-electricblue-900:#084472; --ds-color-electricblue-950:#062b4b;
+  /* Neutral / Midnight */
+  --ds-color-neutral-0:#ffffff; --ds-color-neutral-50:#fafafa; --ds-color-neutral-100:#f3f4f6;
+  --ds-color-neutral-200:#e2e4e9; --ds-color-neutral-300:#d1d4db; --ds-color-neutral-400:#9ba1b0;
+  --ds-color-neutral-500:#6b7180; --ds-color-neutral-600:#4c5261; --ds-color-neutral-700:#3a3f4b;
+  --ds-color-neutral-800:#25272c; --ds-color-neutral-900:#16181d; --ds-color-neutral-950:#08090c;
+  --ds-color-neutral-midnight:#0b111c;
+  /* Radius */
+  --ds-radius-static:4px; --ds-radius-interactive:24px; --ds-radius-pill:9999px;
+  /* Type */
+  --ds-font-sans:'Nunito Sans', system-ui, -apple-system, sans-serif;
+  --ds-fw-extralight:200; --ds-fw-light:300; --ds-fw-regular:400; --ds-fw-semibold:600; --ds-fw-bold:700;
+  --ds-fs-xs:12px; --ds-fs-sm:14px; --ds-fs-md:16px; --ds-fs-lg:20px; --ds-fs-xl:28px; --ds-fs-2xl:40px;
+}
